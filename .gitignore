@@ -1,0 +1,10 @@
+# Ignore everything
+*
+
+# Except these files
+!.gitignore
+!pipeline.mjs
+!README.md
+
+# Always ignore environment files and sensitive data
+.env
